@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-26T17:30:49Z",
+  "generated_at_utc": "2026-11-27T11:58:39Z",
   "max_products_per_country": 50000,
   "total_countries": 188,
   "total_sqlite_mb": 418.5,
@@ -14,7 +14,16 @@
       "sqlite_mb": 13.09,
       "gzip_mb": 4.97,
       "food_pack_file": "australia/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": true,
+      "complete_folder": "australia-complete",
+      "complete_products": 83132,
+      "complete_sqlite_mb": 17.56,
+      "complete_gzip_mb": 7.03,
+      "complete_pack_file": "australia-complete/food.sqlite.gz",
+      "complete_pack_parts": [
+        "australia-complete/food.sqlite.gz"
+      ]
     },
     {
       "country": "belgium",
@@ -24,7 +33,16 @@
       "sqlite_mb": 18.15,
       "gzip_mb": 6.56,
       "food_pack_file": "belgium/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": true,
+      "complete_folder": "belgium-complete",
+      "complete_products": 98638,
+      "complete_sqlite_mb": 24.69,
+      "complete_gzip_mb": 9.44,
+      "complete_pack_file": "belgium-complete/food.sqlite.gz",
+      "complete_pack_parts": [
+        "belgium-complete/food.sqlite.gz"
+      ]
     },
     {
       "country": "canada",
@@ -34,7 +52,16 @@
       "sqlite_mb": 15.49,
       "gzip_mb": 5.62,
       "food_pack_file": "canada/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": true,
+      "complete_folder": "canada-complete",
+      "complete_products": 127758,
+      "complete_sqlite_mb": 25.8,
+      "complete_gzip_mb": 10.12,
+      "complete_pack_file": "canada-complete/food.sqlite.gz",
+      "complete_pack_parts": [
+        "canada-complete/food.sqlite.gz"
+      ]
     },
     {
       "country": "france",
@@ -44,7 +71,18 @@
       "sqlite_mb": 25.09,
       "gzip_mb": 9.05,
       "food_pack_file": "france/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": true,
+      "complete_folder": "france-complete",
+      "complete_products": 1178022,
+      "complete_sqlite_mb": 282.71,
+      "complete_gzip_mb": 100.5,
+      "complete_pack_file": null,
+      "complete_pack_parts": [
+        "france-complete/food.sqlite.gz.part1",
+        "france-complete/food.sqlite.gz.part2",
+        "france-complete/food.sqlite.gz.part3"
+      ]
     },
     {
       "country": "germany",
@@ -54,7 +92,16 @@
       "sqlite_mb": 24.28,
       "gzip_mb": 9.17,
       "food_pack_file": "germany/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": true,
+      "complete_folder": "germany-complete",
+      "complete_products": 420338,
+      "complete_sqlite_mb": 95.5,
+      "complete_gzip_mb": 37.57,
+      "complete_pack_file": "germany-complete/food.sqlite.gz",
+      "complete_pack_parts": [
+        "germany-complete/food.sqlite.gz"
+      ]
     },
     {
       "country": "ireland",
@@ -64,7 +111,16 @@
       "sqlite_mb": 10.25,
       "gzip_mb": 4.11,
       "food_pack_file": "ireland/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": true,
+      "complete_folder": "ireland-complete",
+      "complete_products": 75698,
+      "complete_sqlite_mb": 13.66,
+      "complete_gzip_mb": 5.75,
+      "complete_pack_file": "ireland-complete/food.sqlite.gz",
+      "complete_pack_parts": [
+        "ireland-complete/food.sqlite.gz"
+      ]
     },
     {
       "country": "italy",
@@ -74,7 +130,16 @@
       "sqlite_mb": 19.38,
       "gzip_mb": 7.16,
       "food_pack_file": "italy/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": true,
+      "complete_folder": "italy-complete",
+      "complete_products": 264031,
+      "complete_sqlite_mb": 48.86,
+      "complete_gzip_mb": 18.95,
+      "complete_pack_file": "italy-complete/food.sqlite.gz",
+      "complete_pack_parts": [
+        "italy-complete/food.sqlite.gz"
+      ]
     },
     {
       "country": "netherlands",
@@ -84,7 +149,16 @@
       "sqlite_mb": 18.62,
       "gzip_mb": 6.48,
       "food_pack_file": "netherlands/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": true,
+      "complete_folder": "netherlands-complete",
+      "complete_products": 113904,
+      "complete_sqlite_mb": 27.79,
+      "complete_gzip_mb": 10.17,
+      "complete_pack_file": "netherlands-complete/food.sqlite.gz",
+      "complete_pack_parts": [
+        "netherlands-complete/food.sqlite.gz"
+      ]
     },
     {
       "country": "spain",
@@ -94,7 +168,16 @@
       "sqlite_mb": 22.52,
       "gzip_mb": 8.21,
       "food_pack_file": "spain/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": true,
+      "complete_folder": "spain-complete",
+      "complete_products": 343126,
+      "complete_sqlite_mb": 63.36,
+      "complete_gzip_mb": 24.48,
+      "complete_pack_file": "spain-complete/food.sqlite.gz",
+      "complete_pack_parts": [
+        "spain-complete/food.sqlite.gz"
+      ]
     },
     {
       "country": "switzerland",
@@ -104,7 +187,16 @@
       "sqlite_mb": 17.97,
       "gzip_mb": 6.72,
       "food_pack_file": "switzerland/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": true,
+      "complete_folder": "switzerland-complete",
+      "complete_products": 103708,
+      "complete_sqlite_mb": 25.46,
+      "complete_gzip_mb": 9.73,
+      "complete_pack_file": "switzerland-complete/food.sqlite.gz",
+      "complete_pack_parts": [
+        "switzerland-complete/food.sqlite.gz"
+      ]
     },
     {
       "country": "united-kingdom",
@@ -114,7 +206,16 @@
       "sqlite_mb": 26.07,
       "gzip_mb": 8.79,
       "food_pack_file": "united-kingdom/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": true,
+      "complete_folder": "united-kingdom-complete",
+      "complete_products": 184529,
+      "complete_sqlite_mb": 49.33,
+      "complete_gzip_mb": 18.27,
+      "complete_pack_file": "united-kingdom-complete/food.sqlite.gz",
+      "complete_pack_parts": [
+        "united-kingdom-complete/food.sqlite.gz"
+      ]
     },
     {
       "country": "united-states",
@@ -124,7 +225,16 @@
       "sqlite_mb": 24.32,
       "gzip_mb": 8.14,
       "food_pack_file": "united-states/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": true,
+      "complete_folder": "united-states-complete",
+      "complete_products": 990156,
+      "complete_sqlite_mb": 291.46,
+      "complete_gzip_mb": 86.05,
+      "complete_pack_file": "united-states-complete/food.sqlite.gz",
+      "complete_pack_parts": [
+        "united-states-complete/food.sqlite.gz"
+      ]
     },
     {
       "country": "japan",
@@ -134,7 +244,8 @@
       "sqlite_mb": 8.43,
       "gzip_mb": 3.52,
       "food_pack_file": "japan/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "romania",
@@ -144,7 +255,8 @@
       "sqlite_mb": 8.57,
       "gzip_mb": 3.32,
       "food_pack_file": "romania/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "brazil",
@@ -154,7 +266,8 @@
       "sqlite_mb": 7.91,
       "gzip_mb": 2.94,
       "food_pack_file": "brazil/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "poland",
@@ -164,7 +277,8 @@
       "sqlite_mb": 8.15,
       "gzip_mb": 3.12,
       "food_pack_file": "poland/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "russia",
@@ -174,7 +288,8 @@
       "sqlite_mb": 9.01,
       "gzip_mb": 2.83,
       "food_pack_file": "russia/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "norway",
@@ -184,7 +299,8 @@
       "sqlite_mb": 8.04,
       "gzip_mb": 2.93,
       "food_pack_file": "norway/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "sweden",
@@ -194,7 +310,8 @@
       "sqlite_mb": 5.79,
       "gzip_mb": 2.26,
       "food_pack_file": "sweden/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "india",
@@ -204,7 +321,8 @@
       "sqlite_mb": 5.39,
       "gzip_mb": 2.04,
       "food_pack_file": "india/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "austria",
@@ -214,7 +332,8 @@
       "sqlite_mb": 5.8,
       "gzip_mb": 2.28,
       "food_pack_file": "austria/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "denmark",
@@ -224,7 +343,8 @@
       "sqlite_mb": 4.72,
       "gzip_mb": 1.86,
       "food_pack_file": "denmark/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "portugal",
@@ -234,7 +354,8 @@
       "sqlite_mb": 5.64,
       "gzip_mb": 2.09,
       "food_pack_file": "portugal/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "finland",
@@ -244,7 +365,8 @@
       "sqlite_mb": 4.52,
       "gzip_mb": 1.76,
       "food_pack_file": "finland/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "czech-republic",
@@ -254,7 +376,8 @@
       "sqlite_mb": 5.02,
       "gzip_mb": 2.02,
       "food_pack_file": "czech-republic/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "mexico",
@@ -264,7 +387,8 @@
       "sqlite_mb": 4.85,
       "gzip_mb": 1.68,
       "food_pack_file": "mexico/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "morocco",
@@ -274,7 +398,8 @@
       "sqlite_mb": 4.86,
       "gzip_mb": 1.89,
       "food_pack_file": "morocco/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "saudi-arabia",
@@ -284,7 +409,8 @@
       "sqlite_mb": 2.5,
       "gzip_mb": 1.04,
       "food_pack_file": "saudi-arabia/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "bulgaria",
@@ -294,7 +420,8 @@
       "sqlite_mb": 6.41,
       "gzip_mb": 2.18,
       "food_pack_file": "bulgaria/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "new-zealand",
@@ -304,7 +431,8 @@
       "sqlite_mb": 3.65,
       "gzip_mb": 1.41,
       "food_pack_file": "new-zealand/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "argentina",
@@ -314,7 +442,8 @@
       "sqlite_mb": 3.39,
       "gzip_mb": 1.3,
       "food_pack_file": "argentina/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "singapore",
@@ -324,7 +453,8 @@
       "sqlite_mb": 2.21,
       "gzip_mb": 0.9,
       "food_pack_file": "singapore/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "greece",
@@ -334,7 +464,8 @@
       "sqlite_mb": 3.54,
       "gzip_mb": 1.36,
       "food_pack_file": "greece/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "luxembourg",
@@ -344,7 +475,8 @@
       "sqlite_mb": 2.32,
       "gzip_mb": 0.99,
       "food_pack_file": "luxembourg/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "hungary",
@@ -354,7 +486,8 @@
       "sqlite_mb": 2.65,
       "gzip_mb": 1.08,
       "food_pack_file": "hungary/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "south-africa",
@@ -364,7 +497,8 @@
       "sqlite_mb": 2.09,
       "gzip_mb": 0.82,
       "food_pack_file": "south-africa/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "china",
@@ -374,7 +508,8 @@
       "sqlite_mb": 1.95,
       "gzip_mb": 0.85,
       "food_pack_file": "china/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "lithuania",
@@ -384,7 +519,8 @@
       "sqlite_mb": 1.88,
       "gzip_mb": 0.78,
       "food_pack_file": "lithuania/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "colombia",
@@ -394,7 +530,8 @@
       "sqlite_mb": 2.43,
       "gzip_mb": 0.81,
       "food_pack_file": "colombia/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "turkey",
@@ -404,7 +541,8 @@
       "sqlite_mb": 2.38,
       "gzip_mb": 0.91,
       "food_pack_file": "turkey/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "philippines",
@@ -414,7 +552,8 @@
       "sqlite_mb": 1.64,
       "gzip_mb": 0.65,
       "food_pack_file": "philippines/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "indonesia",
@@ -424,7 +563,8 @@
       "sqlite_mb": 1.39,
       "gzip_mb": 0.58,
       "food_pack_file": "indonesia/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "israel",
@@ -434,7 +574,8 @@
       "sqlite_mb": 1.57,
       "gzip_mb": 0.61,
       "food_pack_file": "israel/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "united-arab-emirates",
@@ -444,7 +585,8 @@
       "sqlite_mb": 1.43,
       "gzip_mb": 0.61,
       "food_pack_file": "united-arab-emirates/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "slovakia",
@@ -454,7 +596,8 @@
       "sqlite_mb": 1.76,
       "gzip_mb": 0.74,
       "food_pack_file": "slovakia/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "thailand",
@@ -464,7 +607,8 @@
       "sqlite_mb": 3.83,
       "gzip_mb": 1.11,
       "food_pack_file": "thailand/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "croatia",
@@ -474,7 +618,8 @@
       "sqlite_mb": 2.04,
       "gzip_mb": 0.83,
       "food_pack_file": "croatia/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "chile",
@@ -484,7 +629,8 @@
       "sqlite_mb": 2.0,
       "gzip_mb": 0.73,
       "food_pack_file": "chile/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "malaysia",
@@ -494,7 +640,8 @@
       "sqlite_mb": 1.18,
       "gzip_mb": 0.51,
       "food_pack_file": "malaysia/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "estonia",
@@ -504,7 +651,8 @@
       "sqlite_mb": 1.11,
       "gzip_mb": 0.46,
       "food_pack_file": "estonia/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "ukraine",
@@ -514,7 +662,8 @@
       "sqlite_mb": 2.39,
       "gzip_mb": 0.77,
       "food_pack_file": "ukraine/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "qatar",
@@ -524,7 +673,8 @@
       "sqlite_mb": 1.0,
       "gzip_mb": 0.41,
       "food_pack_file": "qatar/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "algeria",
@@ -534,7 +684,8 @@
       "sqlite_mb": 1.28,
       "gzip_mb": 0.51,
       "food_pack_file": "algeria/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "iraq",
@@ -544,7 +695,8 @@
       "sqlite_mb": 0.81,
       "gzip_mb": 0.34,
       "food_pack_file": "iraq/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "latvia",
@@ -554,7 +706,8 @@
       "sqlite_mb": 0.97,
       "gzip_mb": 0.41,
       "food_pack_file": "latvia/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "bolivia",
@@ -564,7 +717,8 @@
       "sqlite_mb": 1.81,
       "gzip_mb": 0.59,
       "food_pack_file": "bolivia/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "serbia",
@@ -574,7 +728,8 @@
       "sqlite_mb": 1.21,
       "gzip_mb": 0.49,
       "food_pack_file": "serbia/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "slovenia",
@@ -584,7 +739,8 @@
       "sqlite_mb": 1.02,
       "gzip_mb": 0.42,
       "food_pack_file": "slovenia/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "egypt",
@@ -594,7 +750,8 @@
       "sqlite_mb": 0.64,
       "gzip_mb": 0.26,
       "food_pack_file": "egypt/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "lebanon",
@@ -604,7 +761,8 @@
       "sqlite_mb": 0.55,
       "gzip_mb": 0.22,
       "food_pack_file": "lebanon/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "south-korea",
@@ -614,7 +772,8 @@
       "sqlite_mb": 0.57,
       "gzip_mb": 0.24,
       "food_pack_file": "south-korea/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "iceland",
@@ -624,7 +783,8 @@
       "sqlite_mb": 0.64,
       "gzip_mb": 0.25,
       "food_pack_file": "iceland/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "tunisia",
@@ -634,7 +794,8 @@
       "sqlite_mb": 0.96,
       "gzip_mb": 0.33,
       "food_pack_file": "tunisia/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "kuwait",
@@ -644,7 +805,8 @@
       "sqlite_mb": 0.49,
       "gzip_mb": 0.2,
       "food_pack_file": "kuwait/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "panama",
@@ -654,7 +816,8 @@
       "sqlite_mb": 0.46,
       "gzip_mb": 0.18,
       "food_pack_file": "panama/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "cyprus",
@@ -664,7 +827,8 @@
       "sqlite_mb": 0.64,
       "gzip_mb": 0.27,
       "food_pack_file": "cyprus/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "costa-rica",
@@ -674,7 +838,8 @@
       "sqlite_mb": 0.58,
       "gzip_mb": 0.23,
       "food_pack_file": "costa-rica/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "peru",
@@ -684,7 +849,8 @@
       "sqlite_mb": 0.59,
       "gzip_mb": 0.23,
       "food_pack_file": "peru/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "malta",
@@ -694,7 +860,8 @@
       "sqlite_mb": 0.58,
       "gzip_mb": 0.24,
       "food_pack_file": "malta/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "ecuador",
@@ -704,7 +871,8 @@
       "sqlite_mb": 0.39,
       "gzip_mb": 0.15,
       "food_pack_file": "ecuador/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "uruguay",
@@ -714,7 +882,8 @@
       "sqlite_mb": 0.42,
       "gzip_mb": 0.15,
       "food_pack_file": "uruguay/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "georgia",
@@ -724,7 +893,8 @@
       "sqlite_mb": 0.55,
       "gzip_mb": 0.21,
       "food_pack_file": "georgia/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "dominican-republic",
@@ -734,7 +904,8 @@
       "sqlite_mb": 0.32,
       "gzip_mb": 0.12,
       "food_pack_file": "dominican-republic/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "pakistan",
@@ -744,7 +915,8 @@
       "sqlite_mb": 0.3,
       "gzip_mb": 0.12,
       "food_pack_file": "pakistan/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "bosnia-and-herzegovina",
@@ -754,7 +926,8 @@
       "sqlite_mb": 0.43,
       "gzip_mb": 0.18,
       "food_pack_file": "bosnia-and-herzegovina/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "bahrain",
@@ -764,7 +937,8 @@
       "sqlite_mb": 0.23,
       "gzip_mb": 0.1,
       "food_pack_file": "bahrain/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "nicaragua",
@@ -774,7 +948,8 @@
       "sqlite_mb": 0.21,
       "gzip_mb": 0.08,
       "food_pack_file": "nicaragua/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "cuba",
@@ -784,7 +959,8 @@
       "sqlite_mb": 0.34,
       "gzip_mb": 0.13,
       "food_pack_file": "cuba/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "uzbekistan",
@@ -794,7 +970,8 @@
       "sqlite_mb": 0.31,
       "gzip_mb": 0.12,
       "food_pack_file": "uzbekistan/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "north-macedonia",
@@ -804,7 +981,8 @@
       "sqlite_mb": 0.41,
       "gzip_mb": 0.16,
       "food_pack_file": "north-macedonia/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "vietnam",
@@ -814,7 +992,8 @@
       "sqlite_mb": 0.32,
       "gzip_mb": 0.13,
       "food_pack_file": "vietnam/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "moldova",
@@ -824,7 +1003,8 @@
       "sqlite_mb": 0.34,
       "gzip_mb": 0.14,
       "food_pack_file": "moldova/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "venezuela",
@@ -834,7 +1014,8 @@
       "sqlite_mb": 0.24,
       "gzip_mb": 0.1,
       "food_pack_file": "venezuela/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "belarus",
@@ -844,7 +1025,8 @@
       "sqlite_mb": 0.53,
       "gzip_mb": 0.16,
       "food_pack_file": "belarus/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "cambodia",
@@ -854,7 +1036,8 @@
       "sqlite_mb": 0.26,
       "gzip_mb": 0.1,
       "food_pack_file": "cambodia/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "mauritius",
@@ -864,7 +1047,8 @@
       "sqlite_mb": 0.28,
       "gzip_mb": 0.12,
       "food_pack_file": "mauritius/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "paraguay",
@@ -874,7 +1058,8 @@
       "sqlite_mb": 0.42,
       "gzip_mb": 0.14,
       "food_pack_file": "paraguay/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "el-salvador",
@@ -884,7 +1069,8 @@
       "sqlite_mb": 0.26,
       "gzip_mb": 0.1,
       "food_pack_file": "el-salvador/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "bangladesh",
@@ -894,7 +1080,8 @@
       "sqlite_mb": 0.23,
       "gzip_mb": 0.08,
       "food_pack_file": "bangladesh/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "honduras",
@@ -904,7 +1091,8 @@
       "sqlite_mb": 0.2,
       "gzip_mb": 0.08,
       "food_pack_file": "honduras/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "jordan",
@@ -914,7 +1102,8 @@
       "sqlite_mb": 0.21,
       "gzip_mb": 0.08,
       "food_pack_file": "jordan/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "trinidad-and-tobago",
@@ -924,7 +1113,8 @@
       "sqlite_mb": 0.2,
       "gzip_mb": 0.07,
       "food_pack_file": "trinidad-and-tobago/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "guatemala",
@@ -934,7 +1124,8 @@
       "sqlite_mb": 0.27,
       "gzip_mb": 0.1,
       "food_pack_file": "guatemala/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "senegal",
@@ -944,7 +1135,8 @@
       "sqlite_mb": 0.25,
       "gzip_mb": 0.1,
       "food_pack_file": "senegal/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "azerbaijan",
@@ -954,7 +1146,8 @@
       "sqlite_mb": 0.19,
       "gzip_mb": 0.07,
       "food_pack_file": "azerbaijan/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "andorra",
@@ -964,7 +1157,8 @@
       "sqlite_mb": 0.21,
       "gzip_mb": 0.09,
       "food_pack_file": "andorra/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "albania",
@@ -974,7 +1168,8 @@
       "sqlite_mb": 0.25,
       "gzip_mb": 0.1,
       "food_pack_file": "albania/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "cote-d-ivoire",
@@ -984,7 +1179,8 @@
       "sqlite_mb": 0.22,
       "gzip_mb": 0.09,
       "food_pack_file": "cote-d-ivoire/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "oman",
@@ -994,7 +1190,8 @@
       "sqlite_mb": 0.16,
       "gzip_mb": 0.06,
       "food_pack_file": "oman/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "nigeria",
@@ -1004,7 +1201,8 @@
       "sqlite_mb": 0.18,
       "gzip_mb": 0.06,
       "food_pack_file": "nigeria/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "palestine",
@@ -1014,7 +1212,8 @@
       "sqlite_mb": 0.16,
       "gzip_mb": 0.06,
       "food_pack_file": "palestine/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "sri-lanka",
@@ -1024,7 +1223,8 @@
       "sqlite_mb": 0.14,
       "gzip_mb": 0.05,
       "food_pack_file": "sri-lanka/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "kazakhstan",
@@ -1034,7 +1234,8 @@
       "sqlite_mb": 0.29,
       "gzip_mb": 0.1,
       "food_pack_file": "kazakhstan/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "kenya",
@@ -1044,7 +1245,8 @@
       "sqlite_mb": 0.18,
       "gzip_mb": 0.06,
       "food_pack_file": "kenya/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "libya",
@@ -1054,7 +1256,8 @@
       "sqlite_mb": 0.21,
       "gzip_mb": 0.08,
       "food_pack_file": "libya/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "montenegro",
@@ -1064,7 +1267,8 @@
       "sqlite_mb": 0.18,
       "gzip_mb": 0.07,
       "food_pack_file": "montenegro/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "ethiopia",
@@ -1074,7 +1278,8 @@
       "sqlite_mb": 0.12,
       "gzip_mb": 0.04,
       "food_pack_file": "ethiopia/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "jamaica",
@@ -1084,7 +1289,8 @@
       "sqlite_mb": 0.12,
       "gzip_mb": 0.04,
       "food_pack_file": "jamaica/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "armenia",
@@ -1094,7 +1300,8 @@
       "sqlite_mb": 0.14,
       "gzip_mb": 0.05,
       "food_pack_file": "armenia/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "iran",
@@ -1104,7 +1311,8 @@
       "sqlite_mb": 0.11,
       "gzip_mb": 0.04,
       "food_pack_file": "iran/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "cameroon",
@@ -1114,7 +1322,8 @@
       "sqlite_mb": 0.12,
       "gzip_mb": 0.04,
       "food_pack_file": "cameroon/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "ghana",
@@ -1124,7 +1333,8 @@
       "sqlite_mb": 0.11,
       "gzip_mb": 0.04,
       "food_pack_file": "ghana/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "brunei",
@@ -1134,7 +1344,8 @@
       "sqlite_mb": 0.1,
       "gzip_mb": 0.03,
       "food_pack_file": "brunei/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "madagascar",
@@ -1144,7 +1355,8 @@
       "sqlite_mb": 0.11,
       "gzip_mb": 0.03,
       "food_pack_file": "madagascar/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "myanmar",
@@ -1154,7 +1366,8 @@
       "sqlite_mb": 0.07,
       "gzip_mb": 0.02,
       "food_pack_file": "myanmar/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "suriname",
@@ -1164,7 +1377,8 @@
       "sqlite_mb": 0.07,
       "gzip_mb": 0.02,
       "food_pack_file": "suriname/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "monaco",
@@ -1174,7 +1388,8 @@
       "sqlite_mb": 0.09,
       "gzip_mb": 0.03,
       "food_pack_file": "monaco/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "zambia",
@@ -1184,7 +1399,8 @@
       "sqlite_mb": 0.07,
       "gzip_mb": 0.02,
       "food_pack_file": "zambia/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "somalia",
@@ -1194,7 +1410,8 @@
       "sqlite_mb": 0.07,
       "gzip_mb": 0.02,
       "food_pack_file": "somalia/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "maldives",
@@ -1204,7 +1421,8 @@
       "sqlite_mb": 0.07,
       "gzip_mb": 0.02,
       "food_pack_file": "maldives/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "gabon",
@@ -1214,7 +1432,8 @@
       "sqlite_mb": 0.07,
       "gzip_mb": 0.02,
       "food_pack_file": "gabon/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "nepal",
@@ -1224,7 +1443,8 @@
       "sqlite_mb": 0.08,
       "gzip_mb": 0.02,
       "food_pack_file": "nepal/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "rwanda",
@@ -1234,7 +1454,8 @@
       "sqlite_mb": 0.07,
       "gzip_mb": 0.02,
       "food_pack_file": "rwanda/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "burkina-faso",
@@ -1244,7 +1465,8 @@
       "sqlite_mb": 0.07,
       "gzip_mb": 0.02,
       "food_pack_file": "burkina-faso/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "afghanistan",
@@ -1254,7 +1476,8 @@
       "sqlite_mb": 0.1,
       "gzip_mb": 0.03,
       "food_pack_file": "afghanistan/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "barbados",
@@ -1264,7 +1487,8 @@
       "sqlite_mb": 0.06,
       "gzip_mb": 0.02,
       "food_pack_file": "barbados/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "belize",
@@ -1274,7 +1498,8 @@
       "sqlite_mb": 0.05,
       "gzip_mb": 0.01,
       "food_pack_file": "belize/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "mongolia",
@@ -1284,7 +1509,8 @@
       "sqlite_mb": 0.08,
       "gzip_mb": 0.02,
       "food_pack_file": "mongolia/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "yemen",
@@ -1294,7 +1520,8 @@
       "sqlite_mb": 0.06,
       "gzip_mb": 0.02,
       "food_pack_file": "yemen/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "democratic-republic-of-the-congo",
@@ -1304,7 +1531,8 @@
       "sqlite_mb": 0.07,
       "gzip_mb": 0.02,
       "food_pack_file": "democratic-republic-of-the-congo/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "comoros",
@@ -1314,7 +1542,8 @@
       "sqlite_mb": 0.04,
       "gzip_mb": 0.01,
       "food_pack_file": "comoros/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "papua-new-guinea",
@@ -1324,7 +1553,8 @@
       "sqlite_mb": 0.04,
       "gzip_mb": 0.01,
       "food_pack_file": "papua-new-guinea/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "seychelles",
@@ -1334,7 +1564,8 @@
       "sqlite_mb": 0.04,
       "gzip_mb": 0.01,
       "food_pack_file": "seychelles/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "mali",
@@ -1344,7 +1575,8 @@
       "sqlite_mb": 0.05,
       "gzip_mb": 0.02,
       "food_pack_file": "mali/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "syria",
@@ -1354,7 +1586,8 @@
       "sqlite_mb": 0.04,
       "gzip_mb": 0.01,
       "food_pack_file": "syria/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "kyrgyzstan",
@@ -1364,7 +1597,8 @@
       "sqlite_mb": 0.05,
       "gzip_mb": 0.01,
       "food_pack_file": "kyrgyzstan/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "haiti",
@@ -1374,7 +1608,8 @@
       "sqlite_mb": 0.04,
       "gzip_mb": 0.01,
       "food_pack_file": "haiti/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "benin",
@@ -1384,7 +1619,8 @@
       "sqlite_mb": 0.04,
       "gzip_mb": 0.01,
       "food_pack_file": "benin/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "mauritania",
@@ -1394,7 +1630,8 @@
       "sqlite_mb": 0.04,
       "gzip_mb": 0.01,
       "food_pack_file": "mauritania/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "liechtenstein",
@@ -1404,7 +1641,8 @@
       "sqlite_mb": 0.04,
       "gzip_mb": 0.01,
       "food_pack_file": "liechtenstein/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "sierra-leone",
@@ -1414,7 +1652,8 @@
       "sqlite_mb": 0.03,
       "gzip_mb": 0.01,
       "food_pack_file": "sierra-leone/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "guinea",
@@ -1424,7 +1663,8 @@
       "sqlite_mb": 0.03,
       "gzip_mb": 0.01,
       "food_pack_file": "guinea/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "tanzania",
@@ -1434,7 +1674,8 @@
       "sqlite_mb": 0.03,
       "gzip_mb": 0.01,
       "food_pack_file": "tanzania/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "san-marino",
@@ -1444,7 +1685,8 @@
       "sqlite_mb": 0.03,
       "gzip_mb": 0.01,
       "food_pack_file": "san-marino/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "togo",
@@ -1454,7 +1696,8 @@
       "sqlite_mb": 0.03,
       "gzip_mb": 0.01,
       "food_pack_file": "togo/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "congo",
@@ -1464,7 +1707,8 @@
       "sqlite_mb": 0.04,
       "gzip_mb": 0.01,
       "food_pack_file": "congo/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "fiji",
@@ -1474,7 +1718,8 @@
       "sqlite_mb": 0.04,
       "gzip_mb": 0.01,
       "food_pack_file": "fiji/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "guyana",
@@ -1484,7 +1729,8 @@
       "sqlite_mb": 0.03,
       "gzip_mb": 0.01,
       "food_pack_file": "guyana/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "namibia",
@@ -1494,7 +1740,8 @@
       "sqlite_mb": 0.03,
       "gzip_mb": 0.01,
       "food_pack_file": "namibia/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "uganda",
@@ -1504,7 +1751,8 @@
       "sqlite_mb": 0.03,
       "gzip_mb": 0.01,
       "food_pack_file": "uganda/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "niger",
@@ -1514,7 +1762,8 @@
       "sqlite_mb": 0.03,
       "gzip_mb": 0.01,
       "food_pack_file": "niger/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "mozambique",
@@ -1524,7 +1773,8 @@
       "sqlite_mb": 0.03,
       "gzip_mb": 0.01,
       "food_pack_file": "mozambique/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "botswana",
@@ -1534,7 +1784,8 @@
       "sqlite_mb": 0.03,
       "gzip_mb": 0.01,
       "food_pack_file": "botswana/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "zimbabwe",
@@ -1544,7 +1795,8 @@
       "sqlite_mb": 0.03,
       "gzip_mb": 0.01,
       "food_pack_file": "zimbabwe/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "saint-lucia",
@@ -1554,7 +1806,8 @@
       "sqlite_mb": 0.03,
       "gzip_mb": 0.01,
       "food_pack_file": "saint-lucia/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "dominica",
@@ -1564,7 +1817,8 @@
       "sqlite_mb": 0.05,
       "gzip_mb": 0.01,
       "food_pack_file": "dominica/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "djibouti",
@@ -1574,7 +1828,8 @@
       "sqlite_mb": 0.03,
       "gzip_mb": 0.01,
       "food_pack_file": "djibouti/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "angola",
@@ -1584,7 +1839,8 @@
       "sqlite_mb": 0.03,
       "gzip_mb": 0.01,
       "food_pack_file": "angola/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "laos",
@@ -1594,7 +1850,8 @@
       "sqlite_mb": 0.03,
       "gzip_mb": 0.01,
       "food_pack_file": "laos/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "cabo-verde",
@@ -1604,7 +1861,8 @@
       "sqlite_mb": 0.03,
       "gzip_mb": 0.0,
       "food_pack_file": "cabo-verde/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "grenada",
@@ -1614,7 +1872,8 @@
       "sqlite_mb": 0.03,
       "gzip_mb": 0.01,
       "food_pack_file": "grenada/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "sudan",
@@ -1624,7 +1883,8 @@
       "sqlite_mb": 0.02,
       "gzip_mb": 0.0,
       "food_pack_file": "sudan/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "antigua-and-barbuda",
@@ -1634,7 +1894,8 @@
       "sqlite_mb": 0.03,
       "gzip_mb": 0.01,
       "food_pack_file": "antigua-and-barbuda/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "malawi",
@@ -1644,7 +1905,8 @@
       "sqlite_mb": 0.02,
       "gzip_mb": 0.0,
       "food_pack_file": "malawi/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "chad",
@@ -1654,7 +1916,8 @@
       "sqlite_mb": 0.02,
       "gzip_mb": 0.0,
       "food_pack_file": "chad/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "vanuatu",
@@ -1664,7 +1927,8 @@
       "sqlite_mb": 0.02,
       "gzip_mb": 0.0,
       "food_pack_file": "vanuatu/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "tajikistan",
@@ -1674,7 +1938,8 @@
       "sqlite_mb": 0.03,
       "gzip_mb": 0.0,
       "food_pack_file": "tajikistan/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "liberia",
@@ -1684,7 +1949,8 @@
       "sqlite_mb": 0.02,
       "gzip_mb": 0.0,
       "food_pack_file": "liberia/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "eswatini",
@@ -1694,7 +1960,8 @@
       "sqlite_mb": 0.02,
       "gzip_mb": 0.0,
       "food_pack_file": "eswatini/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "burundi",
@@ -1704,7 +1971,8 @@
       "sqlite_mb": 0.02,
       "gzip_mb": 0.0,
       "food_pack_file": "burundi/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "north-korea",
@@ -1714,7 +1982,8 @@
       "sqlite_mb": 0.02,
       "gzip_mb": 0.0,
       "food_pack_file": "north-korea/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "saint-vincent-and-the-grenadines",
@@ -1724,7 +1993,8 @@
       "sqlite_mb": 0.02,
       "gzip_mb": 0.0,
       "food_pack_file": "saint-vincent-and-the-grenadines/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "bhutan",
@@ -1734,7 +2004,8 @@
       "sqlite_mb": 0.03,
       "gzip_mb": 0.0,
       "food_pack_file": "bhutan/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "equatorial-guinea",
@@ -1744,7 +2015,8 @@
       "sqlite_mb": 0.02,
       "gzip_mb": 0.0,
       "food_pack_file": "equatorial-guinea/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "south-sudan",
@@ -1754,7 +2026,8 @@
       "sqlite_mb": 0.02,
       "gzip_mb": 0.0,
       "food_pack_file": "south-sudan/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "timor-leste",
@@ -1764,7 +2037,8 @@
       "sqlite_mb": 0.02,
       "gzip_mb": 0.0,
       "food_pack_file": "timor-leste/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "saint-kitts-and-nevis",
@@ -1774,7 +2048,8 @@
       "sqlite_mb": 0.02,
       "gzip_mb": 0.0,
       "food_pack_file": "saint-kitts-and-nevis/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "central-african-republic",
@@ -1784,7 +2059,8 @@
       "sqlite_mb": 0.02,
       "gzip_mb": 0.0,
       "food_pack_file": "central-african-republic/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "palau",
@@ -1794,7 +2070,8 @@
       "sqlite_mb": 0.02,
       "gzip_mb": 0.0,
       "food_pack_file": "palau/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "gambia",
@@ -1804,7 +2081,8 @@
       "sqlite_mb": 0.02,
       "gzip_mb": 0.0,
       "food_pack_file": "gambia/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "lesotho",
@@ -1814,7 +2092,8 @@
       "sqlite_mb": 0.02,
       "gzip_mb": 0.0,
       "food_pack_file": "lesotho/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "samoa",
@@ -1824,7 +2103,8 @@
       "sqlite_mb": 0.02,
       "gzip_mb": 0.0,
       "food_pack_file": "samoa/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "tonga",
@@ -1834,7 +2114,8 @@
       "sqlite_mb": 0.02,
       "gzip_mb": 0.0,
       "food_pack_file": "tonga/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "vatican-city",
@@ -1844,7 +2125,8 @@
       "sqlite_mb": 0.02,
       "gzip_mb": 0.0,
       "food_pack_file": "vatican-city/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "eritrea",
@@ -1854,7 +2136,8 @@
       "sqlite_mb": 0.02,
       "gzip_mb": 0.0,
       "food_pack_file": "eritrea/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "marshall-islands",
@@ -1864,7 +2147,8 @@
       "sqlite_mb": 0.02,
       "gzip_mb": 0.0,
       "food_pack_file": "marshall-islands/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "solomon-islands",
@@ -1874,7 +2158,8 @@
       "sqlite_mb": 0.02,
       "gzip_mb": 0.0,
       "food_pack_file": "solomon-islands/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     },
     {
       "country": "sao-tome-and-principe",
@@ -1884,7 +2169,10 @@
       "sqlite_mb": 0.02,
       "gzip_mb": 0.0,
       "food_pack_file": "sao-tome-and-principe/food.sqlite.gz",
-      "drug_packs": []
+      "drug_packs": [],
+      "has_complete_pack": false
     }
-  ]
+  ],
+  "complete_packs_count": 12,
+  "total_complete_gzip_mb": 338.06
 }

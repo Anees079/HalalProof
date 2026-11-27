@@ -1,0 +1,1890 @@
+{
+  "generated_at_utc": "2026-11-26T17:30:49Z",
+  "max_products_per_country": 50000,
+  "total_countries": 188,
+  "total_sqlite_mb": 418.5,
+  "total_gzip_mb": 154.24,
+  "rules_db": "rules.sqlite",
+  "countries": [
+    {
+      "country": "australia",
+      "original_products": 83132,
+      "packed_products": 50000,
+      "trimmed": true,
+      "sqlite_mb": 13.09,
+      "gzip_mb": 4.97,
+      "food_pack_file": "australia/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "belgium",
+      "original_products": 98636,
+      "packed_products": 50000,
+      "trimmed": true,
+      "sqlite_mb": 18.15,
+      "gzip_mb": 6.56,
+      "food_pack_file": "belgium/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "canada",
+      "original_products": 127757,
+      "packed_products": 50000,
+      "trimmed": true,
+      "sqlite_mb": 15.49,
+      "gzip_mb": 5.62,
+      "food_pack_file": "canada/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "france",
+      "original_products": 1178103,
+      "packed_products": 50000,
+      "trimmed": true,
+      "sqlite_mb": 25.09,
+      "gzip_mb": 9.05,
+      "food_pack_file": "france/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "germany",
+      "original_products": 420214,
+      "packed_products": 50000,
+      "trimmed": true,
+      "sqlite_mb": 24.28,
+      "gzip_mb": 9.17,
+      "food_pack_file": "germany/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "ireland",
+      "original_products": 75624,
+      "packed_products": 50000,
+      "trimmed": true,
+      "sqlite_mb": 10.25,
+      "gzip_mb": 4.11,
+      "food_pack_file": "ireland/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "italy",
+      "original_products": 263800,
+      "packed_products": 50000,
+      "trimmed": true,
+      "sqlite_mb": 19.38,
+      "gzip_mb": 7.16,
+      "food_pack_file": "italy/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "netherlands",
+      "original_products": 113817,
+      "packed_products": 50000,
+      "trimmed": true,
+      "sqlite_mb": 18.62,
+      "gzip_mb": 6.48,
+      "food_pack_file": "netherlands/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "spain",
+      "original_products": 342226,
+      "packed_products": 50000,
+      "trimmed": true,
+      "sqlite_mb": 22.52,
+      "gzip_mb": 8.21,
+      "food_pack_file": "spain/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "switzerland",
+      "original_products": 103102,
+      "packed_products": 50000,
+      "trimmed": true,
+      "sqlite_mb": 17.97,
+      "gzip_mb": 6.72,
+      "food_pack_file": "switzerland/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "united-kingdom",
+      "original_products": 184613,
+      "packed_products": 50000,
+      "trimmed": true,
+      "sqlite_mb": 26.07,
+      "gzip_mb": 8.79,
+      "food_pack_file": "united-kingdom/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "united-states",
+      "original_products": 989920,
+      "packed_products": 50000,
+      "trimmed": true,
+      "sqlite_mb": 24.32,
+      "gzip_mb": 8.14,
+      "food_pack_file": "united-states/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "japan",
+      "original_products": 47436,
+      "packed_products": 47436,
+      "trimmed": false,
+      "sqlite_mb": 8.43,
+      "gzip_mb": 3.52,
+      "food_pack_file": "japan/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "romania",
+      "original_products": 44149,
+      "packed_products": 44149,
+      "trimmed": false,
+      "sqlite_mb": 8.57,
+      "gzip_mb": 3.32,
+      "food_pack_file": "romania/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "brazil",
+      "original_products": 36966,
+      "packed_products": 36966,
+      "trimmed": false,
+      "sqlite_mb": 7.91,
+      "gzip_mb": 2.94,
+      "food_pack_file": "brazil/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "poland",
+      "original_products": 33815,
+      "packed_products": 33815,
+      "trimmed": false,
+      "sqlite_mb": 8.15,
+      "gzip_mb": 3.12,
+      "food_pack_file": "poland/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "russia",
+      "original_products": 33538,
+      "packed_products": 33538,
+      "trimmed": false,
+      "sqlite_mb": 9.01,
+      "gzip_mb": 2.83,
+      "food_pack_file": "russia/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "norway",
+      "original_products": 28963,
+      "packed_products": 28963,
+      "trimmed": false,
+      "sqlite_mb": 8.04,
+      "gzip_mb": 2.93,
+      "food_pack_file": "norway/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "sweden",
+      "original_products": 27226,
+      "packed_products": 27226,
+      "trimmed": false,
+      "sqlite_mb": 5.79,
+      "gzip_mb": 2.26,
+      "food_pack_file": "sweden/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "india",
+      "original_products": 23016,
+      "packed_products": 23016,
+      "trimmed": false,
+      "sqlite_mb": 5.39,
+      "gzip_mb": 2.04,
+      "food_pack_file": "india/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "austria",
+      "original_products": 22284,
+      "packed_products": 22284,
+      "trimmed": false,
+      "sqlite_mb": 5.8,
+      "gzip_mb": 2.28,
+      "food_pack_file": "austria/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "denmark",
+      "original_products": 22113,
+      "packed_products": 22113,
+      "trimmed": false,
+      "sqlite_mb": 4.72,
+      "gzip_mb": 1.86,
+      "food_pack_file": "denmark/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "portugal",
+      "original_products": 20896,
+      "packed_products": 20896,
+      "trimmed": false,
+      "sqlite_mb": 5.64,
+      "gzip_mb": 2.09,
+      "food_pack_file": "portugal/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "finland",
+      "original_products": 20781,
+      "packed_products": 20781,
+      "trimmed": false,
+      "sqlite_mb": 4.52,
+      "gzip_mb": 1.76,
+      "food_pack_file": "finland/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "czech-republic",
+      "original_products": 18755,
+      "packed_products": 18755,
+      "trimmed": false,
+      "sqlite_mb": 5.02,
+      "gzip_mb": 2.02,
+      "food_pack_file": "czech-republic/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "mexico",
+      "original_products": 16970,
+      "packed_products": 16970,
+      "trimmed": false,
+      "sqlite_mb": 4.85,
+      "gzip_mb": 1.68,
+      "food_pack_file": "mexico/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "morocco",
+      "original_products": 16749,
+      "packed_products": 16749,
+      "trimmed": false,
+      "sqlite_mb": 4.86,
+      "gzip_mb": 1.89,
+      "food_pack_file": "morocco/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "saudi-arabia",
+      "original_products": 16211,
+      "packed_products": 16211,
+      "trimmed": false,
+      "sqlite_mb": 2.5,
+      "gzip_mb": 1.04,
+      "food_pack_file": "saudi-arabia/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "bulgaria",
+      "original_products": 16102,
+      "packed_products": 16102,
+      "trimmed": false,
+      "sqlite_mb": 6.41,
+      "gzip_mb": 2.18,
+      "food_pack_file": "bulgaria/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "new-zealand",
+      "original_products": 15731,
+      "packed_products": 15731,
+      "trimmed": false,
+      "sqlite_mb": 3.65,
+      "gzip_mb": 1.41,
+      "food_pack_file": "new-zealand/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "argentina",
+      "original_products": 14737,
+      "packed_products": 14737,
+      "trimmed": false,
+      "sqlite_mb": 3.39,
+      "gzip_mb": 1.3,
+      "food_pack_file": "argentina/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "singapore",
+      "original_products": 12125,
+      "packed_products": 12125,
+      "trimmed": false,
+      "sqlite_mb": 2.21,
+      "gzip_mb": 0.9,
+      "food_pack_file": "singapore/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "greece",
+      "original_products": 11585,
+      "packed_products": 11585,
+      "trimmed": false,
+      "sqlite_mb": 3.54,
+      "gzip_mb": 1.36,
+      "food_pack_file": "greece/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "luxembourg",
+      "original_products": 11013,
+      "packed_products": 11013,
+      "trimmed": false,
+      "sqlite_mb": 2.32,
+      "gzip_mb": 0.99,
+      "food_pack_file": "luxembourg/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "hungary",
+      "original_products": 10548,
+      "packed_products": 10548,
+      "trimmed": false,
+      "sqlite_mb": 2.65,
+      "gzip_mb": 1.08,
+      "food_pack_file": "hungary/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "south-africa",
+      "original_products": 9917,
+      "packed_products": 9917,
+      "trimmed": false,
+      "sqlite_mb": 2.09,
+      "gzip_mb": 0.82,
+      "food_pack_file": "south-africa/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "china",
+      "original_products": 9840,
+      "packed_products": 9840,
+      "trimmed": false,
+      "sqlite_mb": 1.95,
+      "gzip_mb": 0.85,
+      "food_pack_file": "china/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "lithuania",
+      "original_products": 9800,
+      "packed_products": 9800,
+      "trimmed": false,
+      "sqlite_mb": 1.88,
+      "gzip_mb": 0.78,
+      "food_pack_file": "lithuania/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "colombia",
+      "original_products": 9275,
+      "packed_products": 9275,
+      "trimmed": false,
+      "sqlite_mb": 2.43,
+      "gzip_mb": 0.81,
+      "food_pack_file": "colombia/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "turkey",
+      "original_products": 9180,
+      "packed_products": 9180,
+      "trimmed": false,
+      "sqlite_mb": 2.38,
+      "gzip_mb": 0.91,
+      "food_pack_file": "turkey/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "philippines",
+      "original_products": 8903,
+      "packed_products": 8903,
+      "trimmed": false,
+      "sqlite_mb": 1.64,
+      "gzip_mb": 0.65,
+      "food_pack_file": "philippines/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "indonesia",
+      "original_products": 8849,
+      "packed_products": 8849,
+      "trimmed": false,
+      "sqlite_mb": 1.39,
+      "gzip_mb": 0.58,
+      "food_pack_file": "indonesia/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "israel",
+      "original_products": 8745,
+      "packed_products": 8745,
+      "trimmed": false,
+      "sqlite_mb": 1.57,
+      "gzip_mb": 0.61,
+      "food_pack_file": "israel/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "united-arab-emirates",
+      "original_products": 8728,
+      "packed_products": 8728,
+      "trimmed": false,
+      "sqlite_mb": 1.43,
+      "gzip_mb": 0.61,
+      "food_pack_file": "united-arab-emirates/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "slovakia",
+      "original_products": 8476,
+      "packed_products": 8476,
+      "trimmed": false,
+      "sqlite_mb": 1.76,
+      "gzip_mb": 0.74,
+      "food_pack_file": "slovakia/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "thailand",
+      "original_products": 8218,
+      "packed_products": 8218,
+      "trimmed": false,
+      "sqlite_mb": 3.83,
+      "gzip_mb": 1.11,
+      "food_pack_file": "thailand/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "croatia",
+      "original_products": 7542,
+      "packed_products": 7542,
+      "trimmed": false,
+      "sqlite_mb": 2.04,
+      "gzip_mb": 0.83,
+      "food_pack_file": "croatia/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "chile",
+      "original_products": 7486,
+      "packed_products": 7486,
+      "trimmed": false,
+      "sqlite_mb": 2.0,
+      "gzip_mb": 0.73,
+      "food_pack_file": "chile/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "malaysia",
+      "original_products": 7154,
+      "packed_products": 7154,
+      "trimmed": false,
+      "sqlite_mb": 1.18,
+      "gzip_mb": 0.51,
+      "food_pack_file": "malaysia/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "estonia",
+      "original_products": 6243,
+      "packed_products": 6243,
+      "trimmed": false,
+      "sqlite_mb": 1.11,
+      "gzip_mb": 0.46,
+      "food_pack_file": "estonia/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "ukraine",
+      "original_products": 6216,
+      "packed_products": 6216,
+      "trimmed": false,
+      "sqlite_mb": 2.39,
+      "gzip_mb": 0.77,
+      "food_pack_file": "ukraine/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "qatar",
+      "original_products": 6181,
+      "packed_products": 6181,
+      "trimmed": false,
+      "sqlite_mb": 1.0,
+      "gzip_mb": 0.41,
+      "food_pack_file": "qatar/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "algeria",
+      "original_products": 5354,
+      "packed_products": 5354,
+      "trimmed": false,
+      "sqlite_mb": 1.28,
+      "gzip_mb": 0.51,
+      "food_pack_file": "algeria/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "iraq",
+      "original_products": 5324,
+      "packed_products": 5324,
+      "trimmed": false,
+      "sqlite_mb": 0.81,
+      "gzip_mb": 0.34,
+      "food_pack_file": "iraq/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "latvia",
+      "original_products": 4537,
+      "packed_products": 4537,
+      "trimmed": false,
+      "sqlite_mb": 0.97,
+      "gzip_mb": 0.41,
+      "food_pack_file": "latvia/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "bolivia",
+      "original_products": 4465,
+      "packed_products": 4465,
+      "trimmed": false,
+      "sqlite_mb": 1.81,
+      "gzip_mb": 0.59,
+      "food_pack_file": "bolivia/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "serbia",
+      "original_products": 4333,
+      "packed_products": 4333,
+      "trimmed": false,
+      "sqlite_mb": 1.21,
+      "gzip_mb": 0.49,
+      "food_pack_file": "serbia/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "slovenia",
+      "original_products": 4011,
+      "packed_products": 4011,
+      "trimmed": false,
+      "sqlite_mb": 1.02,
+      "gzip_mb": 0.42,
+      "food_pack_file": "slovenia/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "egypt",
+      "original_products": 3896,
+      "packed_products": 3896,
+      "trimmed": false,
+      "sqlite_mb": 0.64,
+      "gzip_mb": 0.26,
+      "food_pack_file": "egypt/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "lebanon",
+      "original_products": 3505,
+      "packed_products": 3505,
+      "trimmed": false,
+      "sqlite_mb": 0.55,
+      "gzip_mb": 0.22,
+      "food_pack_file": "lebanon/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "south-korea",
+      "original_products": 3235,
+      "packed_products": 3235,
+      "trimmed": false,
+      "sqlite_mb": 0.57,
+      "gzip_mb": 0.24,
+      "food_pack_file": "south-korea/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "iceland",
+      "original_products": 3115,
+      "packed_products": 3115,
+      "trimmed": false,
+      "sqlite_mb": 0.64,
+      "gzip_mb": 0.25,
+      "food_pack_file": "iceland/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "tunisia",
+      "original_products": 3111,
+      "packed_products": 3111,
+      "trimmed": false,
+      "sqlite_mb": 0.96,
+      "gzip_mb": 0.33,
+      "food_pack_file": "tunisia/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "kuwait",
+      "original_products": 2846,
+      "packed_products": 2846,
+      "trimmed": false,
+      "sqlite_mb": 0.49,
+      "gzip_mb": 0.2,
+      "food_pack_file": "kuwait/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "panama",
+      "original_products": 2663,
+      "packed_products": 2663,
+      "trimmed": false,
+      "sqlite_mb": 0.46,
+      "gzip_mb": 0.18,
+      "food_pack_file": "panama/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "cyprus",
+      "original_products": 2657,
+      "packed_products": 2657,
+      "trimmed": false,
+      "sqlite_mb": 0.64,
+      "gzip_mb": 0.27,
+      "food_pack_file": "cyprus/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "costa-rica",
+      "original_products": 2655,
+      "packed_products": 2655,
+      "trimmed": false,
+      "sqlite_mb": 0.58,
+      "gzip_mb": 0.23,
+      "food_pack_file": "costa-rica/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "peru",
+      "original_products": 2430,
+      "packed_products": 2430,
+      "trimmed": false,
+      "sqlite_mb": 0.59,
+      "gzip_mb": 0.23,
+      "food_pack_file": "peru/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "malta",
+      "original_products": 2159,
+      "packed_products": 2159,
+      "trimmed": false,
+      "sqlite_mb": 0.58,
+      "gzip_mb": 0.24,
+      "food_pack_file": "malta/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "ecuador",
+      "original_products": 2027,
+      "packed_products": 2027,
+      "trimmed": false,
+      "sqlite_mb": 0.39,
+      "gzip_mb": 0.15,
+      "food_pack_file": "ecuador/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "uruguay",
+      "original_products": 1746,
+      "packed_products": 1746,
+      "trimmed": false,
+      "sqlite_mb": 0.42,
+      "gzip_mb": 0.15,
+      "food_pack_file": "uruguay/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "georgia",
+      "original_products": 1678,
+      "packed_products": 1678,
+      "trimmed": false,
+      "sqlite_mb": 0.55,
+      "gzip_mb": 0.21,
+      "food_pack_file": "georgia/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "dominican-republic",
+      "original_products": 1534,
+      "packed_products": 1534,
+      "trimmed": false,
+      "sqlite_mb": 0.32,
+      "gzip_mb": 0.12,
+      "food_pack_file": "dominican-republic/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "pakistan",
+      "original_products": 1524,
+      "packed_products": 1524,
+      "trimmed": false,
+      "sqlite_mb": 0.3,
+      "gzip_mb": 0.12,
+      "food_pack_file": "pakistan/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "bosnia-and-herzegovina",
+      "original_products": 1509,
+      "packed_products": 1509,
+      "trimmed": false,
+      "sqlite_mb": 0.43,
+      "gzip_mb": 0.18,
+      "food_pack_file": "bosnia-and-herzegovina/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "bahrain",
+      "original_products": 1500,
+      "packed_products": 1500,
+      "trimmed": false,
+      "sqlite_mb": 0.23,
+      "gzip_mb": 0.1,
+      "food_pack_file": "bahrain/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "nicaragua",
+      "original_products": 1470,
+      "packed_products": 1470,
+      "trimmed": false,
+      "sqlite_mb": 0.21,
+      "gzip_mb": 0.08,
+      "food_pack_file": "nicaragua/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "cuba",
+      "original_products": 1448,
+      "packed_products": 1448,
+      "trimmed": false,
+      "sqlite_mb": 0.34,
+      "gzip_mb": 0.13,
+      "food_pack_file": "cuba/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "uzbekistan",
+      "original_products": 1447,
+      "packed_products": 1447,
+      "trimmed": false,
+      "sqlite_mb": 0.31,
+      "gzip_mb": 0.12,
+      "food_pack_file": "uzbekistan/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "north-macedonia",
+      "original_products": 1441,
+      "packed_products": 1441,
+      "trimmed": false,
+      "sqlite_mb": 0.41,
+      "gzip_mb": 0.16,
+      "food_pack_file": "north-macedonia/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "vietnam",
+      "original_products": 1440,
+      "packed_products": 1440,
+      "trimmed": false,
+      "sqlite_mb": 0.32,
+      "gzip_mb": 0.13,
+      "food_pack_file": "vietnam/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "moldova",
+      "original_products": 1373,
+      "packed_products": 1373,
+      "trimmed": false,
+      "sqlite_mb": 0.34,
+      "gzip_mb": 0.14,
+      "food_pack_file": "moldova/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "venezuela",
+      "original_products": 1373,
+      "packed_products": 1373,
+      "trimmed": false,
+      "sqlite_mb": 0.24,
+      "gzip_mb": 0.1,
+      "food_pack_file": "venezuela/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "belarus",
+      "original_products": 1330,
+      "packed_products": 1330,
+      "trimmed": false,
+      "sqlite_mb": 0.53,
+      "gzip_mb": 0.16,
+      "food_pack_file": "belarus/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "cambodia",
+      "original_products": 1312,
+      "packed_products": 1312,
+      "trimmed": false,
+      "sqlite_mb": 0.26,
+      "gzip_mb": 0.1,
+      "food_pack_file": "cambodia/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "mauritius",
+      "original_products": 1244,
+      "packed_products": 1244,
+      "trimmed": false,
+      "sqlite_mb": 0.28,
+      "gzip_mb": 0.12,
+      "food_pack_file": "mauritius/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "paraguay",
+      "original_products": 1229,
+      "packed_products": 1229,
+      "trimmed": false,
+      "sqlite_mb": 0.42,
+      "gzip_mb": 0.14,
+      "food_pack_file": "paraguay/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "el-salvador",
+      "original_products": 1203,
+      "packed_products": 1203,
+      "trimmed": false,
+      "sqlite_mb": 0.26,
+      "gzip_mb": 0.1,
+      "food_pack_file": "el-salvador/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "bangladesh",
+      "original_products": 1170,
+      "packed_products": 1170,
+      "trimmed": false,
+      "sqlite_mb": 0.23,
+      "gzip_mb": 0.08,
+      "food_pack_file": "bangladesh/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "honduras",
+      "original_products": 1162,
+      "packed_products": 1162,
+      "trimmed": false,
+      "sqlite_mb": 0.2,
+      "gzip_mb": 0.08,
+      "food_pack_file": "honduras/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "jordan",
+      "original_products": 1041,
+      "packed_products": 1041,
+      "trimmed": false,
+      "sqlite_mb": 0.21,
+      "gzip_mb": 0.08,
+      "food_pack_file": "jordan/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "trinidad-and-tobago",
+      "original_products": 1026,
+      "packed_products": 1026,
+      "trimmed": false,
+      "sqlite_mb": 0.2,
+      "gzip_mb": 0.07,
+      "food_pack_file": "trinidad-and-tobago/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "guatemala",
+      "original_products": 1018,
+      "packed_products": 1018,
+      "trimmed": false,
+      "sqlite_mb": 0.27,
+      "gzip_mb": 0.1,
+      "food_pack_file": "guatemala/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "senegal",
+      "original_products": 978,
+      "packed_products": 978,
+      "trimmed": false,
+      "sqlite_mb": 0.25,
+      "gzip_mb": 0.1,
+      "food_pack_file": "senegal/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "azerbaijan",
+      "original_products": 967,
+      "packed_products": 967,
+      "trimmed": false,
+      "sqlite_mb": 0.19,
+      "gzip_mb": 0.07,
+      "food_pack_file": "azerbaijan/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "andorra",
+      "original_products": 951,
+      "packed_products": 951,
+      "trimmed": false,
+      "sqlite_mb": 0.21,
+      "gzip_mb": 0.09,
+      "food_pack_file": "andorra/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "albania",
+      "original_products": 913,
+      "packed_products": 913,
+      "trimmed": false,
+      "sqlite_mb": 0.25,
+      "gzip_mb": 0.1,
+      "food_pack_file": "albania/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "cote-d-ivoire",
+      "original_products": 894,
+      "packed_products": 894,
+      "trimmed": false,
+      "sqlite_mb": 0.22,
+      "gzip_mb": 0.09,
+      "food_pack_file": "cote-d-ivoire/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "oman",
+      "original_products": 803,
+      "packed_products": 803,
+      "trimmed": false,
+      "sqlite_mb": 0.16,
+      "gzip_mb": 0.06,
+      "food_pack_file": "oman/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "nigeria",
+      "original_products": 796,
+      "packed_products": 796,
+      "trimmed": false,
+      "sqlite_mb": 0.18,
+      "gzip_mb": 0.06,
+      "food_pack_file": "nigeria/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "palestine",
+      "original_products": 735,
+      "packed_products": 735,
+      "trimmed": false,
+      "sqlite_mb": 0.16,
+      "gzip_mb": 0.06,
+      "food_pack_file": "palestine/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "sri-lanka",
+      "original_products": 707,
+      "packed_products": 707,
+      "trimmed": false,
+      "sqlite_mb": 0.14,
+      "gzip_mb": 0.05,
+      "food_pack_file": "sri-lanka/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "kazakhstan",
+      "original_products": 677,
+      "packed_products": 677,
+      "trimmed": false,
+      "sqlite_mb": 0.29,
+      "gzip_mb": 0.1,
+      "food_pack_file": "kazakhstan/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "kenya",
+      "original_products": 608,
+      "packed_products": 608,
+      "trimmed": false,
+      "sqlite_mb": 0.18,
+      "gzip_mb": 0.06,
+      "food_pack_file": "kenya/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "libya",
+      "original_products": 595,
+      "packed_products": 595,
+      "trimmed": false,
+      "sqlite_mb": 0.21,
+      "gzip_mb": 0.08,
+      "food_pack_file": "libya/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "montenegro",
+      "original_products": 560,
+      "packed_products": 560,
+      "trimmed": false,
+      "sqlite_mb": 0.18,
+      "gzip_mb": 0.07,
+      "food_pack_file": "montenegro/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "ethiopia",
+      "original_products": 530,
+      "packed_products": 530,
+      "trimmed": false,
+      "sqlite_mb": 0.12,
+      "gzip_mb": 0.04,
+      "food_pack_file": "ethiopia/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "jamaica",
+      "original_products": 506,
+      "packed_products": 506,
+      "trimmed": false,
+      "sqlite_mb": 0.12,
+      "gzip_mb": 0.04,
+      "food_pack_file": "jamaica/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "armenia",
+      "original_products": 502,
+      "packed_products": 502,
+      "trimmed": false,
+      "sqlite_mb": 0.14,
+      "gzip_mb": 0.05,
+      "food_pack_file": "armenia/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "iran",
+      "original_products": 459,
+      "packed_products": 459,
+      "trimmed": false,
+      "sqlite_mb": 0.11,
+      "gzip_mb": 0.04,
+      "food_pack_file": "iran/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "cameroon",
+      "original_products": 453,
+      "packed_products": 453,
+      "trimmed": false,
+      "sqlite_mb": 0.12,
+      "gzip_mb": 0.04,
+      "food_pack_file": "cameroon/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "ghana",
+      "original_products": 427,
+      "packed_products": 427,
+      "trimmed": false,
+      "sqlite_mb": 0.11,
+      "gzip_mb": 0.04,
+      "food_pack_file": "ghana/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "brunei",
+      "original_products": 408,
+      "packed_products": 408,
+      "trimmed": false,
+      "sqlite_mb": 0.1,
+      "gzip_mb": 0.03,
+      "food_pack_file": "brunei/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "madagascar",
+      "original_products": 408,
+      "packed_products": 408,
+      "trimmed": false,
+      "sqlite_mb": 0.11,
+      "gzip_mb": 0.03,
+      "food_pack_file": "madagascar/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "myanmar",
+      "original_products": 333,
+      "packed_products": 333,
+      "trimmed": false,
+      "sqlite_mb": 0.07,
+      "gzip_mb": 0.02,
+      "food_pack_file": "myanmar/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "suriname",
+      "original_products": 309,
+      "packed_products": 309,
+      "trimmed": false,
+      "sqlite_mb": 0.07,
+      "gzip_mb": 0.02,
+      "food_pack_file": "suriname/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "monaco",
+      "original_products": 302,
+      "packed_products": 302,
+      "trimmed": false,
+      "sqlite_mb": 0.09,
+      "gzip_mb": 0.03,
+      "food_pack_file": "monaco/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "zambia",
+      "original_products": 301,
+      "packed_products": 301,
+      "trimmed": false,
+      "sqlite_mb": 0.07,
+      "gzip_mb": 0.02,
+      "food_pack_file": "zambia/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "somalia",
+      "original_products": 276,
+      "packed_products": 276,
+      "trimmed": false,
+      "sqlite_mb": 0.07,
+      "gzip_mb": 0.02,
+      "food_pack_file": "somalia/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "maldives",
+      "original_products": 272,
+      "packed_products": 272,
+      "trimmed": false,
+      "sqlite_mb": 0.07,
+      "gzip_mb": 0.02,
+      "food_pack_file": "maldives/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "gabon",
+      "original_products": 259,
+      "packed_products": 259,
+      "trimmed": false,
+      "sqlite_mb": 0.07,
+      "gzip_mb": 0.02,
+      "food_pack_file": "gabon/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "nepal",
+      "original_products": 245,
+      "packed_products": 245,
+      "trimmed": false,
+      "sqlite_mb": 0.08,
+      "gzip_mb": 0.02,
+      "food_pack_file": "nepal/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "rwanda",
+      "original_products": 238,
+      "packed_products": 238,
+      "trimmed": false,
+      "sqlite_mb": 0.07,
+      "gzip_mb": 0.02,
+      "food_pack_file": "rwanda/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "burkina-faso",
+      "original_products": 227,
+      "packed_products": 227,
+      "trimmed": false,
+      "sqlite_mb": 0.07,
+      "gzip_mb": 0.02,
+      "food_pack_file": "burkina-faso/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "afghanistan",
+      "original_products": 215,
+      "packed_products": 215,
+      "trimmed": false,
+      "sqlite_mb": 0.1,
+      "gzip_mb": 0.03,
+      "food_pack_file": "afghanistan/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "barbados",
+      "original_products": 211,
+      "packed_products": 211,
+      "trimmed": false,
+      "sqlite_mb": 0.06,
+      "gzip_mb": 0.02,
+      "food_pack_file": "barbados/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "belize",
+      "original_products": 211,
+      "packed_products": 211,
+      "trimmed": false,
+      "sqlite_mb": 0.05,
+      "gzip_mb": 0.01,
+      "food_pack_file": "belize/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "mongolia",
+      "original_products": 211,
+      "packed_products": 211,
+      "trimmed": false,
+      "sqlite_mb": 0.08,
+      "gzip_mb": 0.02,
+      "food_pack_file": "mongolia/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "yemen",
+      "original_products": 197,
+      "packed_products": 197,
+      "trimmed": false,
+      "sqlite_mb": 0.06,
+      "gzip_mb": 0.02,
+      "food_pack_file": "yemen/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "democratic-republic-of-the-congo",
+      "original_products": 196,
+      "packed_products": 196,
+      "trimmed": false,
+      "sqlite_mb": 0.07,
+      "gzip_mb": 0.02,
+      "food_pack_file": "democratic-republic-of-the-congo/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "comoros",
+      "original_products": 183,
+      "packed_products": 183,
+      "trimmed": false,
+      "sqlite_mb": 0.04,
+      "gzip_mb": 0.01,
+      "food_pack_file": "comoros/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "papua-new-guinea",
+      "original_products": 179,
+      "packed_products": 179,
+      "trimmed": false,
+      "sqlite_mb": 0.04,
+      "gzip_mb": 0.01,
+      "food_pack_file": "papua-new-guinea/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "seychelles",
+      "original_products": 174,
+      "packed_products": 174,
+      "trimmed": false,
+      "sqlite_mb": 0.04,
+      "gzip_mb": 0.01,
+      "food_pack_file": "seychelles/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "mali",
+      "original_products": 158,
+      "packed_products": 158,
+      "trimmed": false,
+      "sqlite_mb": 0.05,
+      "gzip_mb": 0.02,
+      "food_pack_file": "mali/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "syria",
+      "original_products": 158,
+      "packed_products": 158,
+      "trimmed": false,
+      "sqlite_mb": 0.04,
+      "gzip_mb": 0.01,
+      "food_pack_file": "syria/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "kyrgyzstan",
+      "original_products": 136,
+      "packed_products": 136,
+      "trimmed": false,
+      "sqlite_mb": 0.05,
+      "gzip_mb": 0.01,
+      "food_pack_file": "kyrgyzstan/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "haiti",
+      "original_products": 135,
+      "packed_products": 135,
+      "trimmed": false,
+      "sqlite_mb": 0.04,
+      "gzip_mb": 0.01,
+      "food_pack_file": "haiti/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "benin",
+      "original_products": 129,
+      "packed_products": 129,
+      "trimmed": false,
+      "sqlite_mb": 0.04,
+      "gzip_mb": 0.01,
+      "food_pack_file": "benin/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "mauritania",
+      "original_products": 128,
+      "packed_products": 128,
+      "trimmed": false,
+      "sqlite_mb": 0.04,
+      "gzip_mb": 0.01,
+      "food_pack_file": "mauritania/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "liechtenstein",
+      "original_products": 125,
+      "packed_products": 125,
+      "trimmed": false,
+      "sqlite_mb": 0.04,
+      "gzip_mb": 0.01,
+      "food_pack_file": "liechtenstein/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "sierra-leone",
+      "original_products": 111,
+      "packed_products": 111,
+      "trimmed": false,
+      "sqlite_mb": 0.03,
+      "gzip_mb": 0.01,
+      "food_pack_file": "sierra-leone/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "guinea",
+      "original_products": 104,
+      "packed_products": 104,
+      "trimmed": false,
+      "sqlite_mb": 0.03,
+      "gzip_mb": 0.01,
+      "food_pack_file": "guinea/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "tanzania",
+      "original_products": 100,
+      "packed_products": 100,
+      "trimmed": false,
+      "sqlite_mb": 0.03,
+      "gzip_mb": 0.01,
+      "food_pack_file": "tanzania/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "san-marino",
+      "original_products": 94,
+      "packed_products": 94,
+      "trimmed": false,
+      "sqlite_mb": 0.03,
+      "gzip_mb": 0.01,
+      "food_pack_file": "san-marino/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "togo",
+      "original_products": 93,
+      "packed_products": 93,
+      "trimmed": false,
+      "sqlite_mb": 0.03,
+      "gzip_mb": 0.01,
+      "food_pack_file": "togo/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "congo",
+      "original_products": 84,
+      "packed_products": 84,
+      "trimmed": false,
+      "sqlite_mb": 0.04,
+      "gzip_mb": 0.01,
+      "food_pack_file": "congo/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "fiji",
+      "original_products": 83,
+      "packed_products": 83,
+      "trimmed": false,
+      "sqlite_mb": 0.04,
+      "gzip_mb": 0.01,
+      "food_pack_file": "fiji/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "guyana",
+      "original_products": 81,
+      "packed_products": 81,
+      "trimmed": false,
+      "sqlite_mb": 0.03,
+      "gzip_mb": 0.01,
+      "food_pack_file": "guyana/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "namibia",
+      "original_products": 80,
+      "packed_products": 80,
+      "trimmed": false,
+      "sqlite_mb": 0.03,
+      "gzip_mb": 0.01,
+      "food_pack_file": "namibia/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "uganda",
+      "original_products": 78,
+      "packed_products": 78,
+      "trimmed": false,
+      "sqlite_mb": 0.03,
+      "gzip_mb": 0.01,
+      "food_pack_file": "uganda/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "niger",
+      "original_products": 70,
+      "packed_products": 70,
+      "trimmed": false,
+      "sqlite_mb": 0.03,
+      "gzip_mb": 0.01,
+      "food_pack_file": "niger/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "mozambique",
+      "original_products": 64,
+      "packed_products": 64,
+      "trimmed": false,
+      "sqlite_mb": 0.03,
+      "gzip_mb": 0.01,
+      "food_pack_file": "mozambique/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "botswana",
+      "original_products": 63,
+      "packed_products": 63,
+      "trimmed": false,
+      "sqlite_mb": 0.03,
+      "gzip_mb": 0.01,
+      "food_pack_file": "botswana/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "zimbabwe",
+      "original_products": 56,
+      "packed_products": 56,
+      "trimmed": false,
+      "sqlite_mb": 0.03,
+      "gzip_mb": 0.01,
+      "food_pack_file": "zimbabwe/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "saint-lucia",
+      "original_products": 55,
+      "packed_products": 55,
+      "trimmed": false,
+      "sqlite_mb": 0.03,
+      "gzip_mb": 0.01,
+      "food_pack_file": "saint-lucia/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "dominica",
+      "original_products": 53,
+      "packed_products": 53,
+      "trimmed": false,
+      "sqlite_mb": 0.05,
+      "gzip_mb": 0.01,
+      "food_pack_file": "dominica/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "djibouti",
+      "original_products": 52,
+      "packed_products": 52,
+      "trimmed": false,
+      "sqlite_mb": 0.03,
+      "gzip_mb": 0.01,
+      "food_pack_file": "djibouti/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "angola",
+      "original_products": 49,
+      "packed_products": 49,
+      "trimmed": false,
+      "sqlite_mb": 0.03,
+      "gzip_mb": 0.01,
+      "food_pack_file": "angola/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "laos",
+      "original_products": 44,
+      "packed_products": 44,
+      "trimmed": false,
+      "sqlite_mb": 0.03,
+      "gzip_mb": 0.01,
+      "food_pack_file": "laos/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "cabo-verde",
+      "original_products": 39,
+      "packed_products": 39,
+      "trimmed": false,
+      "sqlite_mb": 0.03,
+      "gzip_mb": 0.0,
+      "food_pack_file": "cabo-verde/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "grenada",
+      "original_products": 39,
+      "packed_products": 39,
+      "trimmed": false,
+      "sqlite_mb": 0.03,
+      "gzip_mb": 0.01,
+      "food_pack_file": "grenada/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "sudan",
+      "original_products": 38,
+      "packed_products": 38,
+      "trimmed": false,
+      "sqlite_mb": 0.02,
+      "gzip_mb": 0.0,
+      "food_pack_file": "sudan/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "antigua-and-barbuda",
+      "original_products": 36,
+      "packed_products": 36,
+      "trimmed": false,
+      "sqlite_mb": 0.03,
+      "gzip_mb": 0.01,
+      "food_pack_file": "antigua-and-barbuda/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "malawi",
+      "original_products": 30,
+      "packed_products": 30,
+      "trimmed": false,
+      "sqlite_mb": 0.02,
+      "gzip_mb": 0.0,
+      "food_pack_file": "malawi/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "chad",
+      "original_products": 29,
+      "packed_products": 29,
+      "trimmed": false,
+      "sqlite_mb": 0.02,
+      "gzip_mb": 0.0,
+      "food_pack_file": "chad/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "vanuatu",
+      "original_products": 27,
+      "packed_products": 27,
+      "trimmed": false,
+      "sqlite_mb": 0.02,
+      "gzip_mb": 0.0,
+      "food_pack_file": "vanuatu/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "tajikistan",
+      "original_products": 25,
+      "packed_products": 25,
+      "trimmed": false,
+      "sqlite_mb": 0.03,
+      "gzip_mb": 0.0,
+      "food_pack_file": "tajikistan/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "liberia",
+      "original_products": 22,
+      "packed_products": 22,
+      "trimmed": false,
+      "sqlite_mb": 0.02,
+      "gzip_mb": 0.0,
+      "food_pack_file": "liberia/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "eswatini",
+      "original_products": 21,
+      "packed_products": 21,
+      "trimmed": false,
+      "sqlite_mb": 0.02,
+      "gzip_mb": 0.0,
+      "food_pack_file": "eswatini/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "burundi",
+      "original_products": 19,
+      "packed_products": 19,
+      "trimmed": false,
+      "sqlite_mb": 0.02,
+      "gzip_mb": 0.0,
+      "food_pack_file": "burundi/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "north-korea",
+      "original_products": 18,
+      "packed_products": 18,
+      "trimmed": false,
+      "sqlite_mb": 0.02,
+      "gzip_mb": 0.0,
+      "food_pack_file": "north-korea/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "saint-vincent-and-the-grenadines",
+      "original_products": 18,
+      "packed_products": 18,
+      "trimmed": false,
+      "sqlite_mb": 0.02,
+      "gzip_mb": 0.0,
+      "food_pack_file": "saint-vincent-and-the-grenadines/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "bhutan",
+      "original_products": 17,
+      "packed_products": 17,
+      "trimmed": false,
+      "sqlite_mb": 0.03,
+      "gzip_mb": 0.0,
+      "food_pack_file": "bhutan/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "equatorial-guinea",
+      "original_products": 14,
+      "packed_products": 14,
+      "trimmed": false,
+      "sqlite_mb": 0.02,
+      "gzip_mb": 0.0,
+      "food_pack_file": "equatorial-guinea/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "south-sudan",
+      "original_products": 12,
+      "packed_products": 12,
+      "trimmed": false,
+      "sqlite_mb": 0.02,
+      "gzip_mb": 0.0,
+      "food_pack_file": "south-sudan/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "timor-leste",
+      "original_products": 12,
+      "packed_products": 12,
+      "trimmed": false,
+      "sqlite_mb": 0.02,
+      "gzip_mb": 0.0,
+      "food_pack_file": "timor-leste/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "saint-kitts-and-nevis",
+      "original_products": 11,
+      "packed_products": 11,
+      "trimmed": false,
+      "sqlite_mb": 0.02,
+      "gzip_mb": 0.0,
+      "food_pack_file": "saint-kitts-and-nevis/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "central-african-republic",
+      "original_products": 9,
+      "packed_products": 9,
+      "trimmed": false,
+      "sqlite_mb": 0.02,
+      "gzip_mb": 0.0,
+      "food_pack_file": "central-african-republic/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "palau",
+      "original_products": 8,
+      "packed_products": 8,
+      "trimmed": false,
+      "sqlite_mb": 0.02,
+      "gzip_mb": 0.0,
+      "food_pack_file": "palau/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "gambia",
+      "original_products": 6,
+      "packed_products": 6,
+      "trimmed": false,
+      "sqlite_mb": 0.02,
+      "gzip_mb": 0.0,
+      "food_pack_file": "gambia/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "lesotho",
+      "original_products": 5,
+      "packed_products": 5,
+      "trimmed": false,
+      "sqlite_mb": 0.02,
+      "gzip_mb": 0.0,
+      "food_pack_file": "lesotho/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "samoa",
+      "original_products": 4,
+      "packed_products": 4,
+      "trimmed": false,
+      "sqlite_mb": 0.02,
+      "gzip_mb": 0.0,
+      "food_pack_file": "samoa/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "tonga",
+      "original_products": 4,
+      "packed_products": 4,
+      "trimmed": false,
+      "sqlite_mb": 0.02,
+      "gzip_mb": 0.0,
+      "food_pack_file": "tonga/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "vatican-city",
+      "original_products": 4,
+      "packed_products": 4,
+      "trimmed": false,
+      "sqlite_mb": 0.02,
+      "gzip_mb": 0.0,
+      "food_pack_file": "vatican-city/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "eritrea",
+      "original_products": 3,
+      "packed_products": 3,
+      "trimmed": false,
+      "sqlite_mb": 0.02,
+      "gzip_mb": 0.0,
+      "food_pack_file": "eritrea/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "marshall-islands",
+      "original_products": 3,
+      "packed_products": 3,
+      "trimmed": false,
+      "sqlite_mb": 0.02,
+      "gzip_mb": 0.0,
+      "food_pack_file": "marshall-islands/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "solomon-islands",
+      "original_products": 3,
+      "packed_products": 3,
+      "trimmed": false,
+      "sqlite_mb": 0.02,
+      "gzip_mb": 0.0,
+      "food_pack_file": "solomon-islands/food.sqlite.gz",
+      "drug_packs": []
+    },
+    {
+      "country": "sao-tome-and-principe",
+      "original_products": 2,
+      "packed_products": 2,
+      "trimmed": false,
+      "sqlite_mb": 0.02,
+      "gzip_mb": 0.0,
+      "food_pack_file": "sao-tome-and-principe/food.sqlite.gz",
+      "drug_packs": []
+    }
+  ]
+}
